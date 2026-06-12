@@ -1,0 +1,499 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/staging' branch; Version is '6000.4.10f1 (feeafc12a938) revision 16706300'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Denis" at "2026-06-12T09:04:19.2405183Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 15724 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-06-12T09:04:19Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+C:/Users/Denis/Desktop/Denis/BoacaDenisMTP
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+52970
+-licensingIpc
+LicenseClient-Denis
+-force-d3d12
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Denis/Desktop/Denis/BoacaDenisMTP
+C:/Users/Denis/Desktop/Denis/BoacaDenisMTP
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [3264]  Target information:
+
+Player connection [3264]  * "[IP] 192.168.1.106 [Port] 0 [Flags] 2 [Guid] 4130399337 [EditorId] 4130399337 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-7N2GQP9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3264] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [3264] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 6.02 ms, found 4 plugins.
+Initialize engine version: 6000.4.10f1 (feeafc12a938)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Denis/Desktop/Denis/BoacaDenisMTP/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3080 Laptop GPU (ID=0x249c)
+    Vendor:          NVIDIA
+    VRAM:            8016 MB
+    App VRAM Budget: 7248 MB
+    Driver:          32.0.15.9649
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56404
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Denis"
+[Licensing::IpcConnector] LicenseClient-Denis channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Denis-6000.4.10" at "2026-06-12T09:04:20.7908518Z"
+Registering precompiled unity dll's ...
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 18372, path: "C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              7a9b418e4d2946b3baceef80be4eba40
+  Correlation Id:          79e317e72e40c6348a6384357edbe626
+  External correlation Id: 6360639713856729700
+  Machine Id:              VLY4LL2cBZWi6tZzVi7DT050ZeI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Denis-6000.4.10" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+Registered in 0.003456 seconds.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Denis-6000.4.10-notifications" at "2026-06-12T09:04:20.8033193Z"
+[Licensing::Module] Licensing Background thread has ended after 1.56s
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.435 seconds
+Domain Reload Profiling: 1058ms
+	BeginReloadAssembly (206ms)
+	RebuildCommonClasses (56ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (108ms)
+	LoadAllAssembliesAndSetupDomain (235ms)
+		LoadAssemblies (198ms)
+		AnalyzeDomain (224ms)
+			TypeCache.Refresh (223ms)
+				TypeCache.ScanAssembly (207ms)
+	FinalizeReload (437ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (48ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (123ms)
+			ProcessInitializeOnLoadMethodAttributes (92ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 7972025862739-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Refreshing native plugins compatible for Editor in 2.20 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.40 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.971 seconds
+Domain Reload Profiling: 1966ms
+	BeginReloadAssembly (218ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (84ms)
+	LoadAllAssembliesAndSetupDomain (638ms)
+		LoadAssemblies (430ms)
+		AnalyzeDomain (323ms)
+			TypeCache.Refresh (227ms)
+				TypeCache.ScanAssembly (206ms)
+			BuildScriptInfoCaches (80ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (971ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (197ms)
+			ProcessInitializeOnLoadAttributes (391ms)
+			ProcessInitializeOnLoadMethodAttributes (98ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.57 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6584 unused Assets / (6.2 MB). Loaded Objects now: 7411.
+Memory consumption went from 160.6 MB to 154.4 MB.
+Total: 12.450300 ms (FindLiveObjects: 1.115700 ms CreateObjectMapping: 1.128400 ms MarkObjects: 6.916600 ms  DeleteObjects: 3.285300 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 155049.665135 seconds.
+  path: Assets/Sci-Fi ToiletMech/Mesh/Sci-Fi ToiletMech Skin 1.fbx
+  importAddress: Guid(fc3956512bc7215439fff8c79e83ed8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Mesh/Sci-Fi ToiletMech Skin 1.fbx using Guid(fc3956512bc7215439fff8c79e83ed8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6240666e9ed5c70bc571d9b7181c80f1') in 0.1883544 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53468105508c16bb5be0c8f585f11f36 DependenciesID=268212c878f7e9e6c0efbf0e238a1dec StaticDependenciesID=9a36bd3bce07561aed661d290f63af23 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 617
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Sci-Fi ToiletMech/Sci-Fi ToiletMech.unity
+  importAddress: Guid(81939f5b79d85634b905cde25e568c1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Sci-Fi ToiletMech.unity using Guid(81939f5b79d85634b905cde25e568c1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2ebb8b4e32d224253515dcf46b9b7585') in 0.0106058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=461dc7f6b0963ca4ff38853dc7b28104 DependenciesID=c03e596fdba4e52b0b334513f886b908 StaticDependenciesID=a8d91ddbff5f78985a4fe9b2fa43a6e2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Toilet_Skin 4.mat
+  importAddress: Guid(ee51d781e8f1cb647a0781d249275013) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Toilet_Skin 4.mat using Guid(ee51d781e8f1cb647a0781d249275013) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6a9111f7796ec8329b4d463356896e5f') in 0.1183173 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a253e196c91626d8d23db7bfe9eb183a DependenciesID=7b782dc08e548d7063001808bca3d357 StaticDependenciesID=e1a8e9550d72625a66600b10f8a88f36 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Turn180.fbx
+  importAddress: Guid(4755ec7c6f8acb045bbb7b72cf5cf1ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Turn180.fbx using Guid(4755ec7c6f8acb045bbb7b72cf5cf1ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e1e6d0a168dcbb87c5bf6ba3f62807a8') in 0.0160326 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=041827c1beb98d62e729d95462b9c7d0 DependenciesID=c075191708e31fec6c4c9a5bb127bfea StaticDependenciesID=d988f76cb32a0fdf7d8d4370e03a5bdb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 505
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@KnockStart.fbx
+  importAddress: Guid(4dfda2aa80ae330448a5b4ff2a133e26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@KnockStart.fbx using Guid(4dfda2aa80ae330448a5b4ff2a133e26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '69fc3ec98ca252f2851a2d27864c5b50') in 0.021568 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3835a880556fbe5ed23b538ae99cf4c DependenciesID=f736347f0e5756666070af214f8b2573 StaticDependenciesID=21437d73692a1273b9ccb1a503c2ff35 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 541
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_B_Shoot.fbx
+  importAddress: Guid(d6bc60c4afd20834f8720009b407329b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_B_Shoot.fbx using Guid(d6bc60c4afd20834f8720009b407329b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '44281d40431e31cc4f3dc53a6f80702f') in 0.0192573 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7f58387d8823cb6e72f2fd5ca5d82f2 DependenciesID=95139cae785e17b5570d02f73e9e18fc StaticDependenciesID=098a7bbe9dc43ed4dfd5edfe5ddbaef8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 515
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Body_Skin 1.mat
+  importAddress: Guid(1a1fdf56d2fc6e94c97c29ac9da5195e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Body_Skin 1.mat using Guid(1a1fdf56d2fc6e94c97c29ac9da5195e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '50f6560222f38c19da492e005f29632b') in 0.0767441 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7b3f5bd6b8b51c1780e45b0762638149 DependenciesID=a82dd901f54ce04bfdc5fe06c7d089ca StaticDependenciesID=c0981dbeaf3d0a38c2f5855eebe2ca0d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Sci-Fi ToiletMech/Prefab/Sci-Fi ToiletMech ToiletProps2 Skin 1.prefab
+  importAddress: Guid(c1cbcd99203e0964eaf9874ecb7cc48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Prefab/Sci-Fi ToiletMech ToiletProps2 Skin 1.prefab using Guid(c1cbcd99203e0964eaf9874ecb7cc48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '47cad27a6eac35fe7a578d5353df3328') in 0.0471623 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6214b76d71dd866c7201e04693a9202 DependenciesID=44ca67d22a45caf004268371fc0fe19e StaticDependenciesID=24c59432e36d6e7264fb90bbdfe55fe5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_R.fbx
+  importAddress: Guid(6cd157fd620175945bc65fdc47dfca35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_R.fbx using Guid(6cd157fd620175945bc65fdc47dfca35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7a9a9e08be7a92f857a2a097569cbc6f') in 0.0177736 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6ee53481a94b5b341e3bb35d02dcf5c DependenciesID=aa7ca18f7e319b0a66096a3f50a83e82 StaticDependenciesID=d3709d0c1656c60a2547d1f6b8c8514a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 505
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/InamicGata.prefab
+  importAddress: Guid(f346986aeb4efa545a5fd7d0cb1ceb74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/InamicGata.prefab using Guid(f346986aeb4efa545a5fd7d0cb1ceb74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'edc6603a5baf87bf526d66ec25758be1') in 0.0596426 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2d7cd8da9b4df1d212803f5aba35437 DependenciesID=52f927c77f663a054f61d43bff91c075 StaticDependenciesID=7189c52c6ad28498c66c48ebb2b859c3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 873
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Sci-Fi ToiletMech/Textures
+  importAddress: Guid(763fca17b92a783459812a5f167b844e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Textures using Guid(763fca17b92a783459812a5f167b844e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b5f8e22e1f6d1c05037884350b58129d') in 0.0059283 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3f05a3d0f770a11d6595e2af53e1e50 DependenciesID=4892e0b59554db63e7ed17c5036d4af9 StaticDependenciesID=b6ec8c66fd40d1d7eed368438dfa4b0b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_R_RM.fbx
+  importAddress: Guid(771272262f5411d4bbaec9ebe564a7cc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_R_RM.fbx using Guid(771272262f5411d4bbaec9ebe564a7cc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd874e7d3383ff67393be6e61a3614685') in 0.0151527 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c38a13fd43972429d1fb55c50d2ab5c9 DependenciesID=bf3f60b44d8b2dcdb082883d1bbc0fb4 StaticDependenciesID=a9f8ea8b6fe8b26c706e2c07b2c49f35 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 503
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Idle1_Toilet.fbx
+  importAddress: Guid(3cb965c2298f1a946a04ba6dde307924) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Idle1_Toilet.fbx using Guid(3cb965c2298f1a946a04ba6dde307924) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c56eb7c45802f6b778847bbb3e8b3bc5') in 0.0138514 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c520e737eed01a48c4196e0f66b79013 DependenciesID=0cbe628b3895f46cfe015eb2499d967f StaticDependenciesID=710866e12bdf16f4bdcc0ecff0555138 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 503
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Sci-Fi ToiletMech/Textures/Skin 2/T_SciFi_ToiletMech_Body_Emissive_Skin2.tga
+  importAddress: Guid(965269a8ce5942343bf5a317c4b9b8f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Textures/Skin 2/T_SciFi_ToiletMech_Body_Emissive_Skin2.tga using Guid(965269a8ce5942343bf5a317c4b9b8f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '29c9e043017d465855d2f32b4c5115f6') in 0.0591888 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4616bf3232f4f306b9c0dd178f162cc8 DependenciesID=516beea553bc3e115462d87b7ab5903a StaticDependenciesID=87fcc7330d4eb3f8d1c6ce571904380d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@JumpEnd.fbx
+  importAddress: Guid(b84677d526acc494f81e9d07c709ea2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@JumpEnd.fbx using Guid(b84677d526acc494f81e9d07c709ea2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f02aca36b43f5fb614ea26d1297a5cf7') in 0.0177384 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a5e881d511e2fc9512d2dd3a9e096c2 DependenciesID=eb719cf262f52a111a177aadf700307d StaticDependenciesID=09d071e0fecf3435a856d834bb539129 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 557
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_F.fbx
+  importAddress: Guid(b4410491a83310643b078907a00ea350) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_F.fbx using Guid(b4410491a83310643b078907a00ea350) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6822613b117da810bb15b883c1544193') in 0.0213036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a738f4b2d7625c430584aee59d1baa61 DependenciesID=74e71b7310a0cdffc68aeaf7a01c7d40 StaticDependenciesID=b040b11a714e3992fc2535c245d1e1c3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 557
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Sci-Fi ToiletMech/Textures/Skin 4/T_SciFi_ToiletMech_Toilet_MetallGloss_Skin4.tga
+  importAddress: Guid(ca5eebf450b4112468f5c325e896409b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Textures/Skin 4/T_SciFi_ToiletMech_Toilet_MetallGloss_Skin4.tga using Guid(ca5eebf450b4112468f5c325e896409b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ddf926b16947ea458072bdd3f710d75d') in 0.0328757 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=52ebffa5c0a55239906c6755b3801d02 DependenciesID=f3b5adf1a24411790e1b2f6b392b01bb StaticDependenciesID=73521b400ba7deab000efb1bafc8ea52 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_F.fbx
+  importAddress: Guid(fe43c41757f1d3f46b79d67920aa747e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_F.fbx using Guid(fe43c41757f1d3f46b79d67920aa747e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '94dde07a047c4555769c014200b79835') in 0.0277077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5bde10143d6ddd3d0286d108e6cfc01 DependenciesID=2443f71fc8e555cf39c492b979276547 StaticDependenciesID=e4c6f95153730399f003a63d710fc5c7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 557
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Toilet_Skin 2.mat
+  importAddress: Guid(f966653003310084fb7647362171bd3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Toilet_Skin 2.mat using Guid(f966653003310084fb7647362171bd3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cdf22bd0dfc2466cc1f1350402ea82ee') in 0.0847765 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9550cc896130bb4710f8d6601e51196b DependenciesID=9b8f34465745713ac16a5974f79514f0 StaticDependenciesID=101d38a6e6076c87a7eec55b2a5bb30c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_B_RM.fbx
+  importAddress: Guid(bce89bc2cfd8722478c2e82d4d16345a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Walk_B_RM.fbx using Guid(bce89bc2cfd8722478c2e82d4d16345a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c8c072ba922fd518e3a6579903f3121d') in 0.0188246 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf39516d1f19ea3ec67f2c56f158156a DependenciesID=5c43d9c37d3bbaf2353d7f1ab0419ca1 StaticDependenciesID=bf583b63a21983c77e88106207a2430f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 503
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Run.fbx
+  importAddress: Guid(da70682d1226ff04da56a346e44dce1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Run.fbx using Guid(da70682d1226ff04da56a346e44dce1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8c7aa28265b98623b00b5fcc549e6698') in 0.0178456 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec5b5aad8e85e0c0956ceb076cc8a8ba DependenciesID=c3199f960f76e2bfd24c339ab02d300f StaticDependenciesID=6217f3d073fb6dc1e7a712bd1070e206 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 557
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Sci-Fi ToiletMech/Textures/Skin 1/T_SciFi_ToiletMech_Toilet_AO_Skin1.tga
+  importAddress: Guid(e4990a7babce4b0489ad39cbcab8848e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Textures/Skin 1/T_SciFi_ToiletMech_Toilet_AO_Skin1.tga using Guid(e4990a7babce4b0489ad39cbcab8848e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f5173698c5da7182234184c46f9d77bb') in 0.0165381 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c553efc288cdba7f6aa604b22f317a62 DependenciesID=bbc0200de364ac0231d2280af5df660a StaticDependenciesID=acf999bf075b31bd10fe5e59ee1ddf78 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Sci-Fi ToiletMech/ExtractMe/BuiltInToHDRP.unitypackage
+  importAddress: Guid(2602c85a973b64a4c88106478772d472) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/ExtractMe/BuiltInToHDRP.unitypackage using Guid(2602c85a973b64a4c88106478772d472) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec176c7963c95319344fc3b50606ba77') in 0.005111 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=beb7761cb3ed79a4629907093fe5ed45 DependenciesID=59eac05cd7476ac5c9992409b3c1bd64 StaticDependenciesID=f56122c48c2eb6f4dd4ba221650bfadd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Body_Skin 2.mat
+  importAddress: Guid(f6ff2014fc375bc42a53b3aac4bc2519) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Materials/M_SciFi_ToiletMech_Body_Skin 2.mat using Guid(f6ff2014fc375bc42a53b3aac4bc2519) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b1871b59bf32da24cac0f516b172dd14') in 0.0515209 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a7f484ca9335949d4b3567448f42cf58 DependenciesID=30a11badeb390c848eb0ee60efc6fa08 StaticDependenciesID=ebbd9a4ee3bf5b99b718bc5a42dbdcca 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sci-Fi ToiletMech/Prefab/Sci-Fi ToiletMech ToiletProps2 Skin 3.prefab
+  importAddress: Guid(471dfbd90f427664f873de01a26a6e95) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Prefab/Sci-Fi ToiletMech ToiletProps2 Skin 3.prefab using Guid(471dfbd90f427664f873de01a26a6e95) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5b4c97af8795e7f206ae19173246bab8') in 0.0115227 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25df44b3f3746db5e364420aa4e98b6e DependenciesID=17a3c32f8e990e8bc752f353be9c575b StaticDependenciesID=9ff4ed4095acbbde5c448d2f2a2ba9e6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_L.fbx
+  importAddress: Guid(a50cd282a6a5b7848b5b682be99943d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_L.fbx using Guid(a50cd282a6a5b7848b5b682be99943d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f0e8c5e77fe1dd5ed39c54e1789acc47') in 0.0171701 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b8e4aa7e7185bfb63766b1bf84c96fc DependenciesID=4512c6de35579ecc4b06a8f0a25016fe StaticDependenciesID=88de2ef73f1ce3c82a486fb21786363b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 557
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Sci-Fi ToiletMech/ExtractMe/Documentation.txt
+  importAddress: Guid(37bd7b13f710125438ecaff7772fef51) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/ExtractMe/Documentation.txt using Guid(37bd7b13f710125438ecaff7772fef51) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bad205a3e533e41b4e3fc669778611ff') in 0.0048475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e1b60d4bf43e6f98d3329f58eb739210 DependenciesID=f25214873cff0d6747d37e791a8b27f2 StaticDependenciesID=7ff6398243869db6509f75c0a45287a3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Idle2.fbx
+  importAddress: Guid(e0081b1c8244ffe47bfbc3d17b818322) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Idle2.fbx using Guid(e0081b1c8244ffe47bfbc3d17b818322) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6218d1fb0c0533d65256be333bca83f0') in 0.0149657 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b387556ce2f98dfc2b16ace285465af5 DependenciesID=ee7955dd110bcc6a38043b39ce62f184 StaticDependenciesID=5d1034ec7c2aa741c099ee4b4be18113 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 557
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_R.fbx
+  importAddress: Guid(38f6def89a2d967469d12c86fd801b36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_R.fbx using Guid(38f6def89a2d967469d12c86fd801b36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '116e60f905ddb4b1d9a5025ccaa1aea6') in 0.016497 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84a71c30fcfdd42156131ad242ee5bfa DependenciesID=163dc71d8db85e438c9c63f047f7e61f StaticDependenciesID=0f3646141d8b037c583c8bc2d9cab777 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 557
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Attack6_Shoot.fbx
+  importAddress: Guid(0215cf1c96134624584d4c1b2dac0f35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@Attack6_Shoot.fbx using Guid(0215cf1c96134624584d4c1b2dac0f35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd3855b4ab99f7ed8c9df58c403709624') in 0.017486 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a9fd5132fe25b6a622ed49c7d12e579 DependenciesID=ab52ec7345cf096f940fe88d43a8afff StaticDependenciesID=10b7b50d486fa24934a0f828f7928b7a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 569
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Sci-Fi ToiletMech
+  importAddress: Guid(cc9cdbb192ac64945b225434e3b7a75e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech using Guid(cc9cdbb192ac64945b225434e3b7a75e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a893e0681d41616088ae40168a343cb7') in 0.0041268 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7ad2c3190116e4502c8df9ead45f8ca DependenciesID=a4dff1ed69e5b1930fd1a4c77db44c07 StaticDependenciesID=3b656806c1ec2e94ce80deb22e7be12b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_B2.fbx
+  importAddress: Guid(2713549c38ddf29419dac08cbd09e386) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Animations/Anim_SciFi_ToiletMech@GetHit_B2.fbx using Guid(2713549c38ddf29419dac08cbd09e386) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3221b065b4a5e95626857facb8c9e1e4') in 0.0239593 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30a5cce1beb21ccebd0b3bea02d3b3a9 DependenciesID=c36f51cc3d902410791d5f7de3434f2b StaticDependenciesID=2fcb41572c416274634581ed0848ad72 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 555
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sci-Fi ToiletMech/Test Animator Controller.controller
+  importAddress: Guid(600c8c182431266438475e735085c5c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sci-Fi ToiletMech/Test Animator Controller.controller using Guid(600c8c182431266438475e735085c5c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6e231b2aedd75eab3d5db342e2382550') in 0.0067908 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6fabbdcd3186e5c36bf3863644988f2c DependenciesID=d01c0aefb4a5aec275c2dbbfb1c81b5e StaticDependenciesID=40298180299e1a41449121fb7e580bfc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
